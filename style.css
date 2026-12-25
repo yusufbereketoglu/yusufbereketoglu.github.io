@@ -124,3 +124,10 @@ a:hover{text-decoration:underline}
 .fiyat-eski{font-size:.8rem;color:#999;text-decoration:line-through}
 .fiyat-yeni{font-size:1.25rem;font-weight:800;color:#c8102e;line-height:1.2}
 .katalog-not{text-align:center;font-size:.8rem;margin-top:16px;opacity:.9}
+
+.katalog-flyers{margin:16px 0 22px}
+.katalog-flyers-hint{text-align:center;font-size:.85rem;opacity:.9;margin-bottom:10px}
+.katalog-flyers-scroll{display:flex;gap:12px;overflow-x:auto;padding:8px 4px 14px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.katalog-page{flex:0 0 min(78vw,280px);scroll-snap-align:center;margin:0;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.katalog-page img{display:block;width:100%;height:auto}
+.katalog-page figcaption{text-align:center;font-size:.8rem;font-weight:700;color:#7a0819;padding:6px 4px;background:#ffd700}
