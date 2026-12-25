@@ -1,35 +1,29 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yılbaşı İndirimleri QR – Bereket Market</title>
-  <style>
-    *{box-sizing:border-box;margin:0;padding:0}
-    body{font-family:system-ui,sans-serif;background:#fff;color:#222;text-align:center;padding:24px}
-    .sheet{max-width:440px;margin:0 auto;border:3px solid #c8102e;border-radius:16px;padding:28px 20px;background:#fff}
-    h1{color:#c8102e;font-size:1.35rem;margin-bottom:6px}
-    .sub{font-size:1rem;color:#555;margin-bottom:18px}
-    .badge{display:inline-block;background:#c8102e;color:#fff;font-weight:700;padding:6px 14px;border-radius:20px;font-size:.9rem;margin-bottom:16px}
-    .qr-wrap{display:inline-block;padding:16px;background:#fff;line-height:0}
-    .qr-wrap img{display:block;width:300px;height:300px}
-    .url{font-size:.95rem;color:#111;margin-top:14px;font-weight:700}
-    .hint{margin-top:14px;font-size:.9rem;color:#666;line-height:1.5}
-    .print-btn{margin-top:20px;padding:12px 24px;background:#c8102e;color:#fff;border:none;border-radius:8px;font-size:1rem;font-weight:700;cursor:pointer}
-    @media print{.print-btn{display:none}body{padding:0}.sheet{border-width:2px}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QR – Bereket Market</title>
+<style>
+body{font-family:system-ui,sans-serif;text-align:center;padding:20px;margin:0}
+.sheet{max-width:400px;margin:0 auto;border:3px solid #c8102e;border-radius:12px;padding:24px}
+h1{color:#c8102e;font-size:1.25rem;margin:8px 0}
+.badge{background:#c8102e;color:#fff;padding:4px 12px;border-radius:16px;font-size:.85rem;font-weight:700}
+img{width:260px;height:260px;margin:12px auto;display:block}
+.url{font-weight:700;margin-top:12px}
+button{margin-top:16px;padding:10px 20px;background:#c8102e;color:#fff;border:0;border-radius:8px;font-weight:700;font-size:1rem}
+@media print{button{display:none}}
+</style>
 </head>
 <body>
-  <div class="sheet">
-    <div class="badge">27 – 31 Aralık</div>
-    <h1>YENİ YIL, ESKİ FİYATLAR!</h1>
-    <p class="sub">İndirimleri görmek için QR kodu okutun</p>
-    <div class="qr-wrap">
-      <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&ecc=H&margin=12&data=https%3A%2F%2Fbereketmarket.net%2F%23katalog" alt="QR kod - bereketmarket.net katalog" width="300" height="300">
-    </div>
-    <p class="url">https://bereketmarket.net/#katalog</p>
-    <p class="hint">Telefon kamerasıyla okutun<br>WhatsApp sipariş: <strong>0551 956 25 53</strong></p>
-  </div>
-  <button class="print-btn" onclick="window.print()">Yazdır</button>
+<div class="sheet">
+<span class="badge">27 – 31 Aralık</span>
+<h1>YENİ YIL, ESKİ FİYATLAR!</h1>
+<p>İndirimleri görmek için okutun</p>
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPgAAAD4CAIAAABOs7xcAAADr0lEQVR42u3dQU7DQAxAUYJy/yuXBWxYRGgGO7bT99aoDenXKDLD9Hi9Xh/wdJ9uAUIHoYPQQeggdBA6CB2EjtBB6CB0EDoIHYQOQgehg9AROggdhA5CB6HDfc6oFzqOY8QvfHWOzdX1r/589nX6vKzoIHSEDkIHoYPQQehwqzP7DarOX4+aE6++TvacPurnn/p5WdHx6AJCB6GD0EHoIHQIdla9cdTctGruG7VPvds++Kd+XlZ0PLqA0EHoIHQQOggdNp1uwbeoufXqnDh7vztWdIQOQgehg9BB6CB0+Bdz9B9R56JknydTtZ/big5CB6GD0EHoIHQQOm+qbI7ebR7cbT96t3PNp8/vreh4dAGhg9BB6CB0EDpsSp+jTzlvJPuc8infM/rU82Gs6Hh0AaGD0EHoIHQQOmw6nBPyxw0qmitX7Wu3ooPQQeggdBA6CB2EDr+E7Ud/t/3Q2fPp7PuZ/TpRn2PUfbai49EFhA5CB6GD0EHosKnsXJeq87+7zZW77TuPOq9mVfbfJazoeHQBoYPQQeggdBA6bCr7ntGo+Wv2/vWqOXH2Pu/p+92t6CB0hA5CB6GD0EHocJOyOfr0fdjT951n63Y+jxUdjy4gdBA6CB2EDkKHTUfVeSnd5qzOO3/G/bGi49EFhA5CB6GD0EHoEKzd+ehV891u79ttLj59n70VHY8uIHQQOggdhA5Ch03HlDn0U/evV52/PuX/B+xHB6GD0BE6CB2EDkKHYun70bP3GXebZ6/Op7PPWV+9b1X/P5A9p7ei49EFhA5CB6GD0EHosGn8+ehV3/cZdT3TdTufx4qORxcQOggdhA5CB6FDsLD96Ktz0G771KefG5O9f3363wGs6Hh0AaGD0EHoIHQQOmwKm6NPmbNmz/u77cNevc7sc2OqrseKjkcXEDoIHYQOQgehw6bx56Nf6XbeefZ1Tvlcqq7Hio5HFxA6CB2EDkIHocOms+qNs89Hj5J9/nr2eepPPZfdig5CR+ggdBA6CB2EDjc53YJYU75vdfV1su9P9vVY0fHoAkIHoYPQQeggdNhkjv5jyjknV3Po7Pm07xkFoYPQQeggdBA6CJ03VTZH7za3vpI9P87+3tPs3yt7n70VHYQOQkfoIHQQOggdiqXP0afsY86+zqjz1LNfP2qferf97lZ0PLqA0EHoIHQQOggdNh1T9oWDFR2EDkJH6CB0EDoIHYQOQgehg9ARuluA0EHoIHQQOggdhA5CB6EjdBA6CB2G+AIrGn8G56AY0QAAAABJRU5ErkJggg==" width="260" height="260" alt="QR">
+<p class="url">bereketmarket.net</p>
+<p>WhatsApp: <strong>0551 956 25 53</strong></p>
+</div>
+<button onclick="window.print()">Yazdır</button>
 </body>
 </html>
