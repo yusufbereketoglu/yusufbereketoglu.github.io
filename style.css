@@ -106,3 +106,21 @@ a:hover{text-decoration:underline}
   section{padding:18px 14px}
   .contact-details dt,.contact-details dd{font-size:.92rem}
 }
+
+/* Yılbaşı Katalog */
+.katalog{background:linear-gradient(180deg,#7a0819 0%,#9a0a22 40%,#c8102e 100%);color:#fff;border:none;border-radius:12px;padding:24px 16px;margin:28px 0 20px;box-shadow:0 8px 24px rgba(122,8,25,.35)}
+.katalog h2{color:#fff;border-bottom:2px solid #ffd700;margin-bottom:8px}
+.katalog-badge{display:inline-block;background:#ffd700;color:#7a0819;font-weight:800;font-size:.85rem;padding:4px 12px;border-radius:20px;margin-bottom:10px}
+.katalog-title{font-size:1.45rem;font-weight:800;text-align:center;letter-spacing:.5px;margin:6px 0 4px;text-shadow:0 2px 4px rgba(0,0,0,.3)}
+.katalog-sub{text-align:center;font-size:.95rem;opacity:.95;margin-bottom:18px}
+.kat-group{margin-bottom:20px}
+.kat-group:last-child{margin-bottom:0}
+.kat-group h3{font-size:1rem;background:rgba(255,215,0,.2);border:1px solid #ffd700;border-radius:8px;padding:8px 12px;margin-bottom:10px;color:#ffd700;text-align:center}
+.urun-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:400px){.urun-grid{grid-template-columns:1fr}}
+.urun{background:rgba(255,255,255,.97);color:#222;border-radius:10px;padding:12px 10px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.urun-ad{font-size:.88rem;font-weight:700;line-height:1.3;margin-bottom:4px;min-height:2.4em}
+.urun-boyut{font-size:.78rem;color:#555;margin-bottom:6px}
+.fiyat-eski{font-size:.8rem;color:#999;text-decoration:line-through}
+.fiyat-yeni{font-size:1.25rem;font-weight:800;color:#c8102e;line-height:1.2}
+.katalog-not{text-align:center;font-size:.8rem;margin-top:16px;opacity:.9}
